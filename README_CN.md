@@ -21,6 +21,9 @@
 
 ---
 
+<p align="center"><a href="docs/assets/mirror-workflow.svg"><img src="docs/assets/mirror-workflow.svg" width="100%" alt="GitHub repository discovery, selection, Gitea migration and report workflow"></a></p>
+<p align="center"><sub>根据源码绘制的仓库发现、迁移与报告流程。</sub></p>
+
 ## 概述
 
 **Gitea GitHub Mirror** 是一个零依赖的 Python 命令行工具，可以自动发现您 GitHub 账号下的所有仓库（公开、私有、Fork、组织和协作者仓库），并在您自建的 [Gitea](https://gitea.io) 服务器上创建**拉取镜像 (Pull Mirror)**。
