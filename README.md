@@ -21,6 +21,9 @@
 
 ---
 
+<p align="center"><a href="docs/assets/mirror-workflow.svg"><img src="docs/assets/mirror-workflow.svg" width="100%" alt="GitHub repository discovery, selection, Gitea migration and report workflow"></a></p>
+<p align="center"><sub>Source-derived architecture illustrating the existing mirror workflow.</sub></p>
+
 ## Overview
 
 **Gitea GitHub Mirror** is a zero-dependency Python CLI tool that discovers every repository under your GitHub account — public, private, forked, organization, and collaborator repos — and creates **pull-mirror clones** on your self-hosted [Gitea](https://gitea.io) instance.
